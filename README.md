@@ -45,7 +45,9 @@ The output of the LUTs which are designed for use with narrow-range output signa
 
 ### LUT Formats
 
-The LUTs are available in Adobe CUBE format.
+All LUTs are available in Adobe CUBE format.
+
+Two LUTs have been created in the new [SMPTE ST 2136-10 format](https://pub.smpte.org/doc/st2136-10/20261116-pub/index.html) to allow implementation testing.  Once satisfactory testing has occurred, we intend to publish a full set of CLF files. See [later section](#SMPTE-ST2136-10-Format-LUTs)
 
 ## Documentation
 
@@ -55,8 +57,16 @@ Release notes, implementation guidelines and guidance on format conversion in HL
 
 These LUTs are licensed under the Apache 2.0 licence. A copy of the licence is visible at [LICENSE](https://www.apache.org/licenses/LICENSE-2.0)
 
+## SMPTE ST2136-10 Format LUTs
+***For Implementation Testing (NEW Dec 2026)***
+
+SMPTE published [SMPTE ST 2136-10](https://pub.smpte.org/doc/st2136-10/20261116-pub/index.html) in November 2026.  We have created two CLF files for implementation tests.  These LUTs have a much stricter metadata schema than the Adobe Cube format and allow automated roll-out across equipment, checking of input video format and correct signalling of output format.  They are designed such that a single file works with both narrow- and full-range inputs and outputs (requiring decision logic within the implementation).  They can also carry multilingual descriptions.
+
+See [CLF Beta Version Readme](LUT_files/CLF-BETA_FOR_IMPLEMENTATION_TESTING_ONLY/BETA_VERSION_README.md) for more details.
+
 ## Repository Update History
 
 | Date | Update Description | LUTS Affected |
 | --- | --- | --- |
 | Sept 2026 | Moved LUT licensing model to Apache 2.0 and incremented version number to 1.8. Changed spacing pattern in LUT 8 to match other LUTs.  No changes to LUT functionality compared to version 1.7. | CUBE LUTs v1.8 |
+| Dec 2026 | Added 2 SMPTE ST 2136-10 CLF files for implementation testing | CLF BETA - For implementation testing only |
