@@ -47,7 +47,7 @@ The output of the LUTs which are designed for use with narrow-range output signa
 
 All LUTs are available in Adobe CUBE format.
 
-Two LUTs have been created in the new [SMPTE ST 2136-10 format](https://pub.smpte.org/doc/st2136-10/20261116-pub/index.html) to allow implementation testing.  Once satisfactory testing has occurred, we intend to publish a full set of CLF files. See(#SMPTE-ST2136-10-Format-LUTs)
+Two LUTs have been created in the new [SMPTE ST 2136-10 format](https://pub.smpte.org/doc/st2136-10/20261116-pub/index.html) to allow implementation testing.  Once satisfactory testing has occurred, we intend to publish a full set of CLF files. See [later section](#SMPTE-ST2136-10-Format-LUTs)
 
 ## Documentation
 
